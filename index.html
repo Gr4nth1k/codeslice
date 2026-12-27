@@ -104,53 +104,9 @@
             <div id="scroll">
               <div id="inner">
                 <pre id="shade" aria-hidden="true"></pre><textarea id="code" spellcheck="false" wrap="off"
-                  autocapitalize="off" aria-label="Code">def errorMessage(message, status=400):
-    return(sendToTheWeb(message, status))
-
-def forProcessingTheJsonFromWeb():
-    return request.json or {}
-
-def validatingNewMovieRequest(incomingData, is_new):
-
-    validated = {}
-
-    if is_new or "title" in incomingData:
-        title = str(incomingData.get("title")).strip()
-        if not title:
-            raise ValueError("Please enter the title")
-        validated["title"] = title
-
-    if "year" in incomingData:
-        year = int(incomingData.get("year"))
-        if not year:
-            raise ValueError("PLease enter the year")
-        validated["year"] = year
-
-    if "rating" in incomingData:
-        rating = float(incomingData.get("rating"))
-        if not rating:
-            raise ValueError("No Rating Provided But Required")
-        validated["rating"] = rating
-
-    if "genre" in incomingData:
-        genre = str(incomingData.get("genre"))
-        if not genre:
-            raise ValueError("Enter the Genre of the movie")
-        validated["genre"] = genre
-
-    if "poster_url" in incomingData:
-        Link = str(incomingData["poster_url"]).strip()
-        if Link and not Link.startswith(("https://", "http://")):
-            raise ValueError("Enter a valid img url")
-        validated["poster_url"] = Link
-
-    if "description" in incomingData:
-        description = str(incomingData.get("description")).strip()
-        if not description:
-            raise ValueError("Description is Required")
-        validated["description"] = description
-
-    return validated</textarea>
+                  autocapitalize="off" aria-label="Code">
+                  {code here}Write or Paste your code here.{code here/}
+                  </textarea>
               </div>
             </div>
           </div>
